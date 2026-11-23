@@ -13,7 +13,7 @@
     "data"
   ],
   "author": "Lim Chee Aun <cheeaun@gmail.com>",
-  "license": "ISC",
+  "license": "MIT",
   "scripts": {
     "preview": "npx serve . -l 8000"
   },

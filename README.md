@@ -59,3 +59,16 @@ Use [`tilesets-cli`](https://github.com/mapbox/tilesets-cli).
 - Create new tileset with recipe: `tilesets create <tileset_id> --recipe data/v1/sg-rail.recipe.json --name "SG Rail"`
 - Update recipe: `tilesets update <tileset_id> --recipe data/v1/sg-rail.recipe.json` (Note: after update, publish to see changes)
 - Publish tileset: `tilesets publish <tileset_id>`
+
+## Attribution
+
+If you reuse the data, keep the source notices:
+
+> Contains information from LTA DataMall, URA, OneMap and data.gov.sg, made
+> available under the [Singapore Open Data Licence
+> 1.0](https://data.gov.sg/open-data-licence); data © OpenStreetMap
+> contributors, licensed under the ODbL; station names from Wikipedia, licensed
+> under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Citymapper route data is proprietary and used only for RailRouter SG
+interoperability.
