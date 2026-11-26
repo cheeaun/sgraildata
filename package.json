@@ -1,6 +1,6 @@
 {
   "name": "sgraildata",
-  "version": "5.1.0",
+  "version": "5.2.0",
   "description": "Singapore Rail data",
   "keywords": [
     "singapore",
@@ -10,12 +10,20 @@
     "metro",
     "mrt",
     "lrt",
+    "monorail",
+    "rail-other",
+    "skytrain",
+    "sentosa",
+    "changi",
     "data"
   ],
   "author": "Lim Chee Aun <cheeaun@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "preview": "npx serve . -l 8000"
+    "preview": "npx serve . -l 8000",
+    "fetch-rail-other": "node scripts/fetch-rail-other-osm && node scripts/fetch-changi-service-patterns",
+    "build-rail-other": "node scripts/build-rail-other-geojson && node scripts/validate-rail-other",
+    "validate-rail-other": "node scripts/validate-rail-other"
   },
   "dependencies": {
     "@mapbox/polyline": "~1.1.1",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.2.0 (26 November 2026)
+
+- Add Sentosa Express and Changi Airport Skytrain dataset, with generated service patterns
+
 ## 5.1.0 (12 July 2026)
 
 - Rename CE1/CE2 station codes to CC34/CC33

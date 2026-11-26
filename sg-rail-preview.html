@@ -46,6 +46,39 @@
     .maplibregl-popup-content {
       max-width: 300px;
     }
+    .layer-toggles {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+    .layer-toggles label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .legend {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 11px;
+      color: #555;
+    }
+    .legend i {
+      display: inline-block;
+      width: 18px;
+      height: 3px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    #data-status {
+      margin-top: 8px;
+      font-size: 11px;
+      color: #b45309;
+    }
   </style>
 </head>
 <body>
@@ -54,6 +87,16 @@
   <div class="info-panel">
     <h3>Singapore Rail Data</h3>
     <div id="feature-count">Loading...</div>
+    <div class="layer-toggles">
+      <label><input type="checkbox" id="toggle-rail" checked> MRT / LRT</label>
+      <label><input type="checkbox" id="toggle-walks" checked> Walk links</label>
+      <label><input type="checkbox" id="toggle-monorail" checked> Rail (other)</label>
+    </div>
+    <div class="legend">
+      <span><i style="background:#DD0B61"></i>Sentosa Express</span>
+      <span><i style="background:#757575"></i>Changi Skytrain</span>
+    </div>
+    <div id="data-status"></div>
   </div>
 
   <script>
@@ -68,19 +111,32 @@
     let exitCount = 0;
     let lineCount = 0;
     let polygonCount = 0;
+    let monorailStationCount = 0;
+    let monorailLineCount = 0;
+    let monorailBuildingCount = 0;
+
+    async function fetchGeoJSON(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+      return response.json();
+    }
 
     async function loadGeoJSONData() {
-      try {
-        const [railRes, walksRes] = await Promise.all([
-          fetch('./data/v1/sg-rail.geojson'),
-          fetch('./data/v1/sg-rail-walks.geojson')
-        ]);
-        if (!railRes.ok) throw new Error(`HTTP error! status: ${railRes.status}`);
-        if (!walksRes.ok) throw new Error(`HTTP error! status: ${walksRes.status}`);
-        return { rail: await railRes.json(), walks: await walksRes.json() };
-      } catch (error) {
-        throw new Error('Failed to load GeoJSON file. Please serve this HTML file via HTTP server (not file://) or use the embedded version.');
+      const [rail, walks, monorail] = await Promise.allSettled([
+        fetchGeoJSON('./data/v1/sg-rail.geojson'),
+        fetchGeoJSON('./data/v1/sg-rail-walks.geojson'),
+        fetchGeoJSON('./data/v1/sg-rail-other.geojson')
+      ]);
+      if (rail.status === 'rejected') {
+        throw new Error('Failed to load rail GeoJSON. Serve this HTML file via HTTP server (not file://).');
       }
+      return {
+        rail: rail.value,
+        walks: walks.status === 'fulfilled' ? walks.value : null,
+        monorail: monorail.status === 'fulfilled' ? monorail.value : null,
+        walksError: walks.status === 'rejected' ? walks.reason : null,
+        monorailError: monorail.status === 'rejected' ? monorail.reason : null
+      };
     }
 
     const lineColors = {
@@ -127,6 +183,10 @@
       if (props.name) {
         content += `<h4 style="margin: 0 0 10px 0; color: #333;">${props.name}</h4>`;
       }
+      if (props.mode === 'monorail') {
+        if (props.network) content += `<p style="margin: 5px 0;"><strong>Network:</strong> ${props.network}</p>`;
+        if (props.station_codes) content += `<p style="margin: 5px 0;"><strong>Station code:</strong> ${props.station_codes}</p>`;
+      }
       if (props.station_codes_1) {
         content += `<p style="margin: 5px 0;"><strong>Walk:</strong> ${props.station_codes_1} ${props.exit_name_1 || ''} → ${props.station_codes_2} ${props.exit_name_2 || ''}</p>`;
         if (props.duration_min) {
@@ -145,8 +205,12 @@
       }
       content += '<div style="margin-top: 10px; font-size: 11px; color: #666;">';
       content += '<strong>All Properties:</strong><br>';
+      const excludedKeys = ['name', 'stop_type', 'station_colors', 'line_color', 'station_codes_1', 'station_codes_2', 'exit_name_1', 'exit_name_2', 'duration_min'];
+      if (props.mode === 'monorail') {
+        excludedKeys.push('network', 'station_codes', 'mode');
+      }
       for (const [key, value] of Object.entries(props)) {
-        if (!['name', 'stop_type', 'station_colors', 'line_color', 'station_codes_1', 'station_codes_2', 'exit_name_1', 'exit_name_2', 'duration_min'].includes(key)) {
+        if (!excludedKeys.includes(key)) {
           content += `${key}: ${value}<br>`;
         }
       }
@@ -154,25 +218,41 @@
       return content;
     }
 
+    let loaded = false;
+
     map.on('idle', () => {
-      if (map.getSource('stations')) return; // Prevent duplicate loading
+      if (loaded) return;
+      loaded = true;
       loadGeoJSONData()
-        .then(({ rail, walks }) => {
+        .then(({ rail, walks, monorail, walksError, monorailError }) => {
           document.getElementById('loading').style.display = 'none';
 
           const data = rail;
-          const walkLineFeatures = walks.features.filter(f => f.geometry.type === 'LineString');
-          const walkPointFeatures = walks.features.filter(f => f.geometry.type === 'Point');
+          const walkLineFeatures = walks ? walks.features.filter(f => f.geometry.type === 'LineString') : [];
+          const walkPointFeatures = walks ? walks.features.filter(f => f.geometry.type === 'Point') : [];
 
           const lineFeatures = data.features.filter(f => f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString');
           const polygonFeatures = data.features.filter(f => f.geometry.type === 'Polygon' || f.geometry.type === 'MultiPolygon');
           const exitFeatures = data.features.filter(f => f.geometry.type === 'Point' && f.properties.stop_type === 'entrance');
           const stationFeatures = data.features.filter(f => f.geometry.type === 'Point' && f.properties.stop_type === 'station');
 
+          const monorailFeatures = monorail ? monorail.features : [];
+          const monorailStationFeatures = monorailFeatures.filter(f => f.geometry.type === 'Point' && f.properties.stop_type === 'station');
+          const monorailLineFeatures = monorailFeatures.filter(f => f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString');
+          const monorailBuildingFeatures = monorailFeatures.filter(f => f.geometry.type === 'Polygon' || f.geometry.type === 'MultiPolygon');
+
           polygonCount = polygonFeatures.length;
           lineCount = lineFeatures.length;
           exitCount = exitFeatures.length;
           stationCount = stationFeatures.length;
+          monorailStationCount = monorailStationFeatures.length;
+          monorailLineCount = monorailLineFeatures.length;
+          monorailBuildingCount = monorailBuildingFeatures.length;
+
+          const statusMessages = [];
+          if (walksError) statusMessages.push('Walk links unavailable.');
+          if (monorailError) statusMessages.push('Rail (other) data unavailable — run the rail-other build.');
+          document.getElementById('data-status').textContent = statusMessages.join(' ');
 
           if (polygonFeatures.length > 0) {
             map.addSource('polygons', {
@@ -375,19 +455,135 @@
 
           }
 
+          const monorailColorExpression = [
+            'match',
+            ['get', 'network'],
+            'sentosa-express', '#DD0B61',
+            'changi-skytrain', '#757575',
+            '#757575'
+          ];
+
+          if (monorailLineFeatures.length > 0) {
+            map.addSource('monorail-lines', {
+              type: 'geojson',
+              data: { type: 'FeatureCollection', features: monorailLineFeatures }
+            });
+            map.addLayer({
+              id: 'monorail-lines-casing',
+              type: 'line',
+              source: 'monorail-lines',
+              paint: {
+                'line-color': '#ffffff',
+                'line-width': 7,
+                'line-opacity': 0.9
+              },
+              layout: {
+                'line-cap': 'round',
+                'line-join': 'round'
+              }
+            });
+            map.addLayer({
+              id: 'monorail-lines',
+              type: 'line',
+              source: 'monorail-lines',
+              paint: {
+                'line-color': monorailColorExpression,
+                'line-width': 4,
+                'line-opacity': 0.9
+              },
+              layout: {
+                'line-cap': 'round',
+                'line-join': 'round'
+              }
+            });
+          }
+
+          if (monorailStationFeatures.length > 0) {
+            map.addSource('monorail-stations', {
+              type: 'geojson',
+              data: { type: 'FeatureCollection', features: monorailStationFeatures }
+            });
+            map.addLayer({
+              id: 'monorail-stations',
+              type: 'circle',
+              source: 'monorail-stations',
+              paint: {
+                'circle-radius': 7,
+                'circle-color': monorailColorExpression,
+                'circle-stroke-color': '#ffffff',
+                'circle-stroke-width': 2,
+                'circle-opacity': 0.95
+              }
+            });
+            map.addLayer({
+              id: 'monorail-station-labels',
+              type: 'symbol',
+              source: 'monorail-stations',
+              minzoom: 12,
+              layout: {
+                'text-field': ['get', 'name'],
+                'text-font': ['Noto Sans Regular'],
+                'text-size': 12,
+                'text-offset': [0, 1.4],
+                'text-anchor': 'top',
+                'text-allow-overlap': false,
+                'text-optional': true
+              },
+              paint: {
+                'text-color': '#333333',
+                'text-halo-color': '#ffffff',
+                'text-halo-width': 1.5
+              }
+            });
+          }
+
+          if (monorailBuildingFeatures.length > 0) {
+            map.addSource('monorail-buildings', {
+              type: 'geojson',
+              data: { type: 'FeatureCollection', features: monorailBuildingFeatures }
+            });
+            map.addLayer({
+              id: 'monorail-buildings',
+              type: 'fill',
+              source: 'monorail-buildings',
+              paint: {
+                'fill-color': monorailColorExpression,
+                'fill-opacity': 0.2
+              }
+            });
+            map.addLayer({
+              id: 'monorail-buildings-stroke',
+              type: 'line',
+              source: 'monorail-buildings',
+              paint: {
+                'line-color': monorailColorExpression,
+                'line-width': 1.5,
+                'line-opacity': 0.8
+              }
+            });
+          }
+
           document.getElementById('feature-count').innerHTML = `
-            <strong>Features:</strong><br>
+            <strong>MRT / LRT:</strong><br>
             Stations: ${stationCount}<br>
             Exits: ${exitCount}<br>
             Lines: ${lineCount}<br>
-            Polygons: ${polygonCount}<br>
+            Buildings: ${polygonCount}<br>
             Walks: ${walkLineFeatures.length}<br>
-            Total: ${stationCount + exitCount + lineCount + polygonCount + walkLineFeatures.length}
+            <br>
+            <strong>Rail (other):</strong><br>
+            Stations: ${monorailStationCount}<br>
+            Lines: ${monorailLineCount}<br>
+            Buildings: ${monorailBuildingCount}<br>
+            Exits: 0<br>
+            <br>
+            <strong>Total:</strong> ${stationCount + exitCount + lineCount + polygonCount + walkLineFeatures.length + monorailStationCount + monorailLineCount + monorailBuildingCount}
           `;
 
-          if (data.features && data.features.length > 0) {
+          const boundsFeatures = [...data.features, ...monorailFeatures];
+          if (boundsFeatures.length > 0) {
             const bounds = new maplibregl.LngLatBounds();
-            data.features.forEach(feature => {
+            boundsFeatures.forEach(feature => {
               if (feature.geometry.type === 'Point') {
                 bounds.extend(feature.geometry.coordinates);
               } else if (feature.geometry.type === 'LineString') {
@@ -401,12 +597,25 @@
               }
             });
 
-            map.fitBounds(bounds, { padding: 50 });
+            map.fitBounds(bounds, {
+              padding: { top: 60, bottom: 60, left: 60, right: 360 }
+            });
           }
 
-          // Priority-based click handling: stations > exits > lines > polygons
+          // Priority-based click handling: rail-other stations > exits > lines > buildings
           map.on('click', (e) => {
-            const layerPriority = ['stations-interchange', 'stations-regular', 'exits', 'lines', 'walk-points', 'walks', 'polygons'];
+            const layerPriority = [
+              'monorail-stations',
+              'monorail-lines',
+              'monorail-buildings',
+              'stations-interchange',
+              'stations-regular',
+              'exits',
+              'lines',
+              'walk-points',
+              'walks',
+              'polygons'
+            ];
 
             for (const layerId of layerPriority) {
               if (map.getLayer(layerId)) {
@@ -423,7 +632,18 @@
           });
 
           // Hover effects for all interactive layers
-          ['polygons', 'lines', 'walks', 'exits', 'stations', 'walk-points'].forEach(layerId => {
+          [
+            'polygons',
+            'lines',
+            'walks',
+            'exits',
+            'stations-regular',
+            'stations-interchange',
+            'walk-points',
+            'monorail-lines',
+            'monorail-stations',
+            'monorail-buildings'
+          ].forEach(layerId => {
             if (map.getLayer(layerId)) {
               map.on('mouseenter', layerId, () => {
                 map.getCanvas().style.cursor = 'pointer';
@@ -433,6 +653,46 @@
               });
             }
           });
+
+          const setVisibility = (layerIds, visible) => {
+            layerIds.forEach(layerId => {
+              if (map.getLayer(layerId)) {
+                map.setLayoutProperty(layerId, 'visibility', visible ? 'visible' : 'none');
+              }
+            });
+          };
+
+          const monorailLineLayers = [
+            'monorail-lines-casing',
+            'monorail-lines'
+          ];
+          const monorailStationLayers = ['monorail-stations', 'monorail-station-labels'];
+          const monorailBuildingLayers = ['monorail-buildings', 'monorail-buildings-stroke'];
+
+          const updateVisibility = () => {
+            const railOn = document.getElementById('toggle-rail').checked;
+            const walksOn = document.getElementById('toggle-walks').checked;
+            const monorailOn = document.getElementById('toggle-monorail').checked;
+
+            setVisibility(['polygons', 'polygons-stroke', 'lines', 'exits', 'stations-regular', 'stations-interchange'], railOn);
+            setVisibility(['walks', 'walk-points'], walksOn);
+            setVisibility([...monorailLineLayers, ...monorailStationLayers, ...monorailBuildingLayers], monorailOn);
+          };
+
+          ['toggle-rail', 'toggle-walks', 'toggle-monorail'].forEach(id => {
+            document.getElementById(id).addEventListener('change', updateVisibility);
+          });
+
+          if (!walkLineFeatures.length) {
+            const toggle = document.getElementById('toggle-walks');
+            toggle.checked = false;
+            toggle.disabled = true;
+          }
+          if (!monorailLineCount) {
+            const toggle = document.getElementById('toggle-monorail');
+            toggle.checked = false;
+            toggle.disabled = true;
+          }
         })
         .catch(error => {
           console.error('Error loading GeoJSON:', error);

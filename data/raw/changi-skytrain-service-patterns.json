@@ -1,0 +1,32 @@
+[
+	{
+		"route": "changi-skytrain-a-a-south",
+		"service_pattern": "single_lane_shuttle",
+		"source": "Wikipedia: Changi Airport Skytrain (System), citing MHI Technical Review Vol.44 No.2",
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_Skytrain#System"
+	},
+	{
+		"route": "changi-skytrain-a-f",
+		"service_pattern": "single_lane_shuttle",
+		"source": "Wikipedia: Changi Airport Skytrain (System), citing MHI Technical Review Vol.44 No.2",
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_Skytrain#System"
+	},
+	{
+		"route": "changi-skytrain-b-c",
+		"service_pattern": "single_lane_shuttle",
+		"source": "Wikipedia: Changi Airport Skytrain (System), citing MHI Technical Review Vol.44 No.2",
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_Skytrain#System"
+	},
+	{
+		"route": "changi-skytrain-b-e",
+		"service_pattern": "bypass_shuttle",
+		"source": "Wikipedia: Changi Airport Skytrain (System), citing MHI Technical Review Vol.44 No.2",
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_Skytrain#System"
+	},
+	{
+		"route": "changi-skytrain-d-e",
+		"service_pattern": "single_lane_shuttle",
+		"source": "Wikipedia: Changi Airport Skytrain (System), citing MHI Technical Review Vol.44 No.2",
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_Skytrain#System"
+	}
+]

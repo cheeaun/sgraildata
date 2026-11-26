@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "layers": {
+    "stations": {
+      "source": "mapbox://tileset-source/cheeaun/sg-rail-other",
+      "minzoom": 6,
+      "maxzoom": 16,
+      "features": {
+        "filter": [
+          "all",
+          ["==", ["geometry-type"], "Point"],
+          ["==", ["get", "stop_type"], "station"]
+        ]
+      },
+      "tiles": {
+        "buffer_size": 10
+      }
+    },
+    "lines": {
+      "source": "mapbox://tileset-source/cheeaun/sg-rail-other",
+      "minzoom": 0,
+      "maxzoom": 16,
+      "features": {
+        "filter": [
+          "all",
+          ["any",
+            ["==", ["geometry-type"], "LineString"],
+            ["==", ["geometry-type"], "MultiLineString"]
+          ],
+          ["has", "line_color"]
+        ],
+        "simplification": ["case", ["<", ["zoom"], 16], 4, 1]
+      }
+    },
+    "buildings": {
+      "source": "mapbox://tileset-source/cheeaun/sg-rail-other",
+      "minzoom": 13,
+      "maxzoom": 16,
+      "features": {
+        "filter": [
+          "all",
+          ["any",
+            ["==", ["geometry-type"], "Polygon"],
+            ["==", ["geometry-type"], "MultiPolygon"]
+          ],
+          ["==", ["get", "type"], "monorail"]
+        ]
+      }
+    }
+  }
+}
