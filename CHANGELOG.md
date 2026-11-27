@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.0.0 (27 November 2026)
+
+- Update station buildings from URA Master Plan 2025
+- Various fixes and improvements
+
 ## 5.2.0 (26 November 2026)
 
 - Add Sentosa Express and Changi Airport Skytrain dataset, with generated service patterns

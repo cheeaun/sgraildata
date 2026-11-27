@@ -1,5 +1,6 @@
 const path = require('path');
 const { simplify } = require('@turf/turf');
+const { sortKeys } = require('../utils');
 const {
   ROOT,
   hash,
@@ -106,14 +107,24 @@ function main() {
       return a.properties.name.localeCompare(b.properties.name);
     });
 
-  const buildings = model.buildings;
+  const buildings = model.buildings.sort(
+    (a, b) =>
+      a.properties.station_codes.localeCompare(b.properties.station_codes) ||
+      a.id - b.id ||
+      JSON.stringify(a.geometry.coordinates).localeCompare(
+        JSON.stringify(b.geometry.coordinates),
+      ),
+  );
 
   const geojson = {
     type: 'FeatureCollection',
     features: [...stations, ...lines, ...buildings],
   };
 
-  writeJson(path.join(ROOT, 'data/v1/sg-rail-other.geojson'), geojson);
+  writeJson(
+    path.join(ROOT, 'data/v1/sg-rail-other.geojson'),
+    sortKeys(geojson),
+  );
 
   const counts = {
     stations: stations.length,

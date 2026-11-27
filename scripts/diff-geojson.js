@@ -212,7 +212,7 @@ for (const [id, f] of addedById) {
     addedBuildings.push([id, f]);
   }
 }
-for (const [code, entry] of removedByCode) {
+for (const entry of removedByCode.values()) {
   removedBuildings.push([entry.id, entry.f]);
 }
 
@@ -282,7 +282,6 @@ if (codeRows.length) {
     const visibleLen = label.replace(/\x1b\[[0-9;]*m/g, '').length;
     const padded = label + ' '.repeat(maxNameLen - visibleLen + 2);
     const d = av - bv;
-    const sign = d > 0 ? '+' : '';
     console.log(boxLine(`  ${padded}${bv} → ${av}  (${delta(d)})`));
   }
 }
@@ -380,7 +379,7 @@ if (missingNames.length) {
   console.log(boxTop(`Missing names  ${c.yellow}${missingNames.length} stations${c.reset}`));
   console.log(boxSep());
   missingNames.sort((a, b) => (a.code || '').localeCompare(b.code || ''));
-  for (const { code, name, missing } of missingNames) {
+  for (const { code, missing } of missingNames) {
     const label = codeToLabel(code, codeName);
     const tags = missing.map((m) => `${c.red}${m}${c.reset}`).join(', ');
     console.log(boxLine(`  ${label}  ${tags}`));

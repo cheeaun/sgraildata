@@ -22,29 +22,19 @@ Changelog in [`CHANGELOG.md`](./CHANGELOG.md).
   - Incomplete underground building data
   - Missing aboveground building data
   - Missing multiple levels (Ground level, basement level, etc)
-- Some exits data are inaccurate and incomplete
+- Some exits data are inaccurate and incomplete; duplicate exit names at a station are reported by lint
 - Rail-other data has no exits, OSM-derived buildings, Chinese names for Sentosa Express only, and Changi Skytrain lines grouped by station pair with `service_pattern` `single_lane_shuttle` or `bypass_shuttle`
 
 ## Data sources
 
-- Routes and stops from [CityMapper](https://citymapper.com/singapore/)
+- Routes, stops and line paths from [CityMapper](https://citymapper.com/singapore/)
   - Run `node scripts/fetch-routes-citymapper`
 - Station names in Chinese and Tamil from Wikipedia
   - Run `node scripts/fetch-mrt-wikipedia`
   - Run `node scripts/fetch-lrt-wikipedia`
 - Train Station Exit Point: https://datamall.lta.gov.sg/content/datamall/en/search_datasets.html?searchText=Train%20Station%20Exit%20Point (convert from `SHP` to `GeoJSON` - instructions below)
   - Or run `node scripts/fetch-exit-layer` to automate download and conversion
-- LTA MRT Station Exit: https://data.gov.sg/collections/367/view
-- Master Plan 2019 Rail Station layer: https://data.gov.sg/datasets/d_8d886e3a83934d7447acdf5bc6959999/view
-~~- Station codes: https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/TrainStation.zip (convert from `SHP` to `JSON Records` - instructions below)~~
-- Train Station Codes and Chinese Names: https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/Train%20Station%20Codes%20and%20Chinese%20Names.zip (XLS file)
-- A point representation to indicate the location of the MRT station: https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial/TrainStation_Apr2025.zip via https://datamall.lta.gov.sg/content/datamall/en/static-data.html
-- Line for Thomson-East Coast Line from OSM:
-  - Run `node scripts/fetch-tel-lines`
-- Line for Punggol LRT (East Loop) from OSM:
-  - Run `node scripts/fetch-punggol-lrt-east-loop`
-- Line for Downtown Line (DTL) from OSM:
-  - Run `node scripts/fetch-downtown-line`
+- Master Plan 2025 Rail Station layer (Amendment, updated 21 Sep 2026): https://data.gov.sg/datasets/d_6f5107a8cf6c9a32439cffbfa9013423/view
 - Sentosa Express and Changi Airport Skytrain from OSM route relations:
   - Sentosa master relation [9663250](https://www.openstreetmap.org/relation/9663250)
   - Changi master relation [2313372](https://www.openstreetmap.org/relation/2313372)
@@ -60,10 +50,40 @@ Changelog in [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Generate final data
 
-- Run `node scripts/build-geojson`
-- For the rail-other dataset:
-  - Run `npm run fetch-rail-other` (OSM data, service patterns)
-  - Run `npm run build-rail-other` (builds and validates)
+**Fetch and regenerate**
+
+- `npm run fetch`: refresh every declared raw source for the main dataset.
+- `npm run fetch-rail-other`: refresh Sentosa Express and Changi Skytrain OSM sources.
+- `npm run regenerate`: run `npm run fetch` and `npm run build`.
+
+**Build**
+
+- `npm run build`: build, lint, validate and diff `sg-rail.geojson`; writes `reports/sg-rail-diff.html` and `.svg`.
+- `npm run build-rail-other`: build, lint, validate and diff `sg-rail-other.geojson`; writes `reports/sg-rail-other-diff.html` and `.svg`.
+- `npm run walk-routes`: regenerate `sg-rail-walks.geojson` (requires OneMap credentials in `.env`).
+
+**Check**
+
+- `npm test`: run unit tests.
+- `npm run sources`: verify every raw file is declared and wired to a fetch script.
+- `npm run lint`: lint both datasets.
+- `npm run lint-rail-other`: lint only the rail-other dataset.
+- `npm run validate`: validate both datasets.
+- `npm run validate-rail-other`: validate only the rail-other dataset.
+- `npm run check`: run tests, source provenance, lint and validation.
+
+**Diff**
+
+- `npm run diff`: show the text diff for the main dataset; supports `--base=path/to/old.geojson`.
+- `npm run diff-rail-other`: show the text diff for the rail-other dataset.
+- `npm run diff-visual`: write the main-dataset visual diff; supports `--base=`, `--category=`, `--match=`, `--bbox=w,s,e,n` and `--out=`.
+- `npm run diff-visual-rail-other`: write the rail-other visual diff.
+
+**Preview**
+
+- `npm run preview`: serve the repository at `http://localhost:8000` for opening reports.
+
+The build commands read files from `data/raw`; run the matching fetch command first if they are missing or stale. The interactive reports load Leaflet and OpenStreetMap tiles from the network; the `.svg` files are static fallbacks.
 
 ## Upload tileset to Mapbox Tiling Service (MTS)
 

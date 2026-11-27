@@ -1,6 +1,6 @@
 {
   "name": "sgraildata",
-  "version": "5.2.0",
+  "version": "6.0.0",
   "description": "Singapore Rail data",
   "keywords": [
     "singapore",
@@ -21,19 +21,31 @@
   "license": "MIT",
   "scripts": {
     "preview": "npx serve . -l 8000",
+    "fetch": "node scripts/fetch-routes-citymapper && node scripts/fetch-mrt-wikipedia && node scripts/fetch-lrt-wikipedia && node scripts/fetch-master-plan && node scripts/fetch-exit-layer",
+    "regenerate": "npm run fetch && npm run build",
+    "build": "node scripts/build-geojson && node scripts/lint-geojson && node scripts/validate-geojson && node scripts/report-diff && node scripts/visual-diff.js --file=data/v1/sg-rail.geojson",
+    "validate": "node scripts/validate-geojson && node scripts/validate-rail-other",
+    "walk-routes": "node scripts/walk-routes",
+    "lint": "node scripts/lint-geojson && node scripts/lint-rail-other",
+    "test": "node --test",
+    "check": "npm test && npm run sources && npm run lint && npm run validate",
     "fetch-rail-other": "node scripts/fetch-rail-other-osm && node scripts/fetch-changi-service-patterns",
-    "build-rail-other": "node scripts/build-rail-other-geojson && node scripts/validate-rail-other",
-    "validate-rail-other": "node scripts/validate-rail-other"
+    "build-rail-other": "node scripts/build-rail-other-geojson && node scripts/lint-rail-other && node scripts/validate-rail-other && node scripts/report-diff --file=data/v1/sg-rail-other.geojson && node scripts/visual-diff.js --file=data/v1/sg-rail-other.geojson",
+    "validate-rail-other": "node scripts/validate-rail-other",
+    "diff": "node scripts/report-diff",
+    "sources": "node scripts/check-sources",
+    "lint-rail-other": "node scripts/lint-rail-other",
+    "diff-rail-other": "node scripts/report-diff --file=data/v1/sg-rail-other.geojson",
+    "diff-visual": "node scripts/visual-diff.js --file=data/v1/sg-rail.geojson",
+    "diff-visual-rail-other": "node scripts/visual-diff.js --file=data/v1/sg-rail-other.geojson"
   },
   "dependencies": {
-    "@mapbox/polyline": "~1.1.1",
-    "@turf/turf": "~6.5.0",
-    "chaikin": "~1.0.0",
-    "cheerio": "~1.0.0-rc.10",
-    "color-namer": "~1.4.0",
-    "dotenv": "~10.0.0",
-    "got": "~11.8.2",
-    "proj4": "^2.20.9",
+    "@mapbox/polyline": "^1.2.1",
+    "@turf/turf": "^7.4.0",
+    "chaikin": "^1.0.0",
+    "cheerio": "^1.2.0",
+    "color-namer": "^1.4.0",
+    "proj4": "^2.23.0",
     "shapefile": "^0.6.6"
   }
 }

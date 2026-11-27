@@ -1,4 +1,6 @@
+const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { ROOT, readJson } = require('./lib/rail-other');
 
 const GEOJSON_FILE = path.join(ROOT, 'data/v1/sg-rail-other.geojson');
@@ -6,7 +8,9 @@ const SERVICE_PATTERNS = new Set(['bypass_shuttle', 'single_lane_shuttle']);
 
 function main() {
   const errors = [];
-  const geojson = readJson(GEOJSON_FILE);
+  const content = fs.readFileSync(GEOJSON_FILE);
+  const geojson = JSON.parse(content);
+  const sha256 = crypto.createHash('sha256').update(content).digest('hex');
   if (geojson.type !== 'FeatureCollection') errors.push('GeoJSON is not a FeatureCollection');
 
   const counts = {
@@ -99,6 +103,7 @@ function main() {
     );
   }
 
+  console.log(`sha256 ${sha256}`);
   console.log('GeoJSON counts:', counts);
   console.log('Chinese names:', zhNamesByNetwork);
 

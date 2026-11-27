@@ -1,5 +1,10 @@
-require('dotenv').config();
-const { ONEMAP_EMAIL, ONEMAP_PASSWORD, MAPBOX_ACCESS_TOKEN } = process.env;
+try {
+  process.loadEnvFile('.env');
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+
+const { ONEMAP_EMAIL, ONEMAP_PASSWORD } = process.env;
 
 const { readFile, writeFile } = require('../utils');
 const distance = require('@turf/distance').default;
@@ -8,7 +13,6 @@ const {
   featureCollection,
   feature,
   lineString,
-  point,
 } = require('@turf/helpers');
 const cleanCoords = require('@turf/clean-coords').default;
 const along = require('@turf/along').default;
@@ -117,22 +121,6 @@ const exitPairs = [];
         );
         const startCoords = exit1.geometry.coordinates;
         const endCoords = exit2.geometry.coordinates;
-        const coords = startCoords.join(',') + ';' + endCoords.join(',');
-        // const { body } = await got(
-        //   `https://api.mapbox.com/directions/v5/mapbox/walking/${encodeURIComponent(
-        //     coords,
-        //   )}`,
-        //   {
-        //     searchParams: {
-        //       geometries: 'geojson',
-        //       access_token: MAPBOX_ACCESS_TOKEN,
-        //     },
-        //     responseType: 'json',
-        //   },
-        // );
-        // // console.log(body);
-        // const { geometry, distance: d, duration } = body.routes[0];
-        // console.log(d, duration);
         const url = new URL('https://www.onemap.gov.sg/api/public/routingsvc/route');
         url.searchParams.set('start', [...startCoords].reverse().join(','));
         url.searchParams.set('end', [...endCoords].reverse().join(','));
@@ -172,7 +160,7 @@ const exitPairs = [];
   }
 
   const exitNamePairs = exitPairs.map(
-    ([p1, e1, p2, e2, dist, dur, geometry]) => {
+    ([p1, e1, p2, e2, dist, dur]) => {
       return {
         'Station A ->': `${p1.properties.name} (Exit ${e1.properties.name})`,
         '<- Station B': `${p2.properties.name} (Exit ${e2.properties.name})`,

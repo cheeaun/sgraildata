@@ -2,7 +2,6 @@ const { open } = require('shapefile');
 const proj4 = require('proj4');
 const { writeFileSync, mkdirSync } = require('fs');
 const { execSync } = require('child_process');
-const { join } = require('path');
 
 // SVY21 (EPSG:3414) → WGS84 (EPSG:4326)
 proj4.defs(

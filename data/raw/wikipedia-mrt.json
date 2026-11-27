@@ -7,7 +7,7 @@
 		"name_zh_Hans": "海军部",
 		"name_ta": "அட்மிரல்ட்டி",
 		"title": "Admiralty MRT station",
-		"url": "/wiki/Admiralty_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Admiralty_MRT_station"
 	},
 	{
 		"codes": [
@@ -17,7 +17,7 @@
 		"name_zh_Hans": "阿裕尼",
 		"name_ta": "அல்ஜூனிட்",
 		"title": "Aljunied MRT station",
-		"url": "/wiki/Aljunied_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Aljunied_MRT_station"
 	},
 	{
 		"codes": [
@@ -27,7 +27,7 @@
 		"name_zh_Hans": "宏茂桥",
 		"name_ta": "அங் மோ கியோ",
 		"title": "Ang Mo Kio MRT station",
-		"url": "/wiki/Ang_Mo_Kio_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Ang_Mo_Kio_MRT_station"
 	},
 	{
 		"codes": [
@@ -37,7 +37,7 @@
 		"name_zh_Hans": "巴特礼",
 		"name_ta": "பார்ட்லி",
 		"title": "Bartley MRT station",
-		"url": "/wiki/Bartley_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bartley_MRT_station"
 	},
 	{
 		"codes": [
@@ -48,7 +48,7 @@
 		"name_zh_Hans": "海湾舫",
 		"name_ta": "பேஃபிரண்ட்",
 		"title": "Bayfront MRT station",
-		"url": "/wiki/Bayfront_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bayfront_MRT_station"
 	},
 	{
 		"codes": [
@@ -58,7 +58,7 @@
 		"name_zh_Hans": "碧湾",
 		"name_ta": "பேஷோர்",
 		"title": "Bayshore MRT station",
-		"url": "/wiki/Bayshore_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bayshore_MRT_station"
 	},
 	{
 		"codes": [
@@ -68,7 +68,7 @@
 		"name_zh_Hans": "美世界",
 		"name_ta": "பியூட்டி வோர்ல்ட்",
 		"title": "Beauty World MRT station",
-		"url": "/wiki/Beauty_World_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Beauty_World_MRT_station"
 	},
 	{
 		"codes": [
@@ -78,7 +78,7 @@
 		"name_zh_Hans": "勿洛",
 		"name_ta": "பிடோக்",
 		"title": "Bedok MRT station",
-		"url": "/wiki/Bedok_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bedok_MRT_station"
 	},
 	{
 		"codes": [
@@ -88,7 +88,7 @@
 		"name_zh_Hans": "勿洛北",
 		"name_ta": "பிடோக் நார்த்",
 		"title": "Bedok North MRT station",
-		"url": "/wiki/Bedok_North_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bedok_North_MRT_station"
 	},
 	{
 		"codes": [
@@ -98,7 +98,7 @@
 		"name_zh_Hans": "勿洛蓄水池",
 		"name_ta": "பிடோக் ரெசவோர்",
 		"title": "Bedok Reservoir MRT station",
-		"url": "/wiki/Bedok_Reservoir_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bedok_Reservoir_MRT_station"
 	},
 	{
 		"codes": [
@@ -108,7 +108,7 @@
 		"name_zh_Hans": "明古连",
 		"name_ta": "பென்கூலன்",
 		"title": "Bencoolen MRT station",
-		"url": "/wiki/Bencoolen_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bencoolen_MRT_station"
 	},
 	{
 		"codes": [
@@ -118,7 +118,7 @@
 		"name_zh_Hans": "明地迷亚",
 		"name_ta": "பெண்டிமியர்",
 		"title": "Bendemeer MRT station",
-		"url": "/wiki/Bendemeer_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bendemeer_MRT_station"
 	},
 	{
 		"codes": [
@@ -129,7 +129,7 @@
 		"name_zh_Hans": "碧山",
 		"name_ta": "பீஷான்",
 		"title": "Bishan MRT station",
-		"url": "/wiki/Bishan_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bishan_MRT_station"
 	},
 	{
 		"codes": [
@@ -139,7 +139,7 @@
 		"name_zh_Hans": "文庆",
 		"name_ta": "பூன் கெங்",
 		"title": "Boon Keng MRT station",
-		"url": "/wiki/Boon_Keng_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Boon_Keng_MRT_station"
 	},
 	{
 		"codes": [
@@ -149,7 +149,7 @@
 		"name_zh_Hans": "文礼",
 		"name_ta": "பூன் லே",
 		"title": "Boon Lay MRT station",
-		"url": "/wiki/Boon_Lay_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Boon_Lay_MRT_station"
 	},
 	{
 		"codes": [
@@ -160,7 +160,7 @@
 		"name_zh_Hans": "植物园",
 		"name_ta": "பூ மலை",
 		"title": "Botanic Gardens MRT station",
-		"url": "/wiki/Botanic_Gardens_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Botanic_Gardens_MRT_station"
 	},
 	{
 		"codes": [
@@ -170,7 +170,7 @@
 		"name_zh_Hans": "布莱德",
 		"name_ta": "பிரேடல்",
 		"title": "Braddell MRT station",
-		"url": "/wiki/Braddell_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Braddell_MRT_station"
 	},
 	{
 		"codes": [
@@ -180,7 +180,7 @@
 		"name_zh_Hans": "百胜",
 		"name_ta": "பிராஸ் பாசா",
 		"title": "Bras Basah MRT station",
-		"url": "/wiki/Bras_Basah_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bras_Basah_MRT_station"
 	},
 	{
 		"codes": [
@@ -190,7 +190,7 @@
 		"name_zh_Hans": "光明山",
 		"name_ta": "பிரைட் ஹில்",
 		"title": "Bright Hill MRT station",
-		"url": "/wiki/Bright_Hill_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bright_Hill_MRT_station"
 	},
 	{
 		"codes": [
@@ -200,7 +200,7 @@
 		"name_zh_Hans": "万国",
 		"name_ta": "புவாங்கோக்",
 		"title": "Buangkok MRT station",
-		"url": "/wiki/Buangkok_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Buangkok_MRT_station"
 	},
 	{
 		"codes": [
@@ -211,7 +211,7 @@
 		"name_zh_Hans": "武吉士",
 		"name_ta": "பூகிஸ்",
 		"title": "Bugis MRT station",
-		"url": "/wiki/Bugis_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bugis_MRT_station"
 	},
 	{
 		"codes": [
@@ -221,7 +221,7 @@
 		"name_zh_Hans": "武吉巴督",
 		"name_ta": "புக்கிட் பாத்தோக்",
 		"title": "Bukit Batok MRT station",
-		"url": "/wiki/Bukit_Batok_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bukit_Batok_MRT_station"
 	},
 	{
 		"codes": [
@@ -231,7 +231,7 @@
 		"name_zh_Hans": "武吉甘柏",
 		"name_ta": "புக்கிட் கோம்பாக்",
 		"title": "Bukit Gombak MRT station",
-		"url": "/wiki/Bukit_Gombak_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bukit_Gombak_MRT_station"
 	},
 	{
 		"codes": [
@@ -242,7 +242,7 @@
 		"name_zh_Hans": "武吉班让",
 		"name_ta": "புக்கிட் பாஞ்சாங்",
 		"title": "Bukit Panjang MRT/LRT station",
-		"url": "/wiki/Bukit_Panjang_MRT/LRT_station"
+		"url": "https://en.wikipedia.org/wiki/Bukit_Panjang_MRT/LRT_station"
 	},
 	{
 		"codes": [
@@ -253,7 +253,7 @@
 		"name_zh_Hans": "波那维斯达",
 		"name_ta": "புவன விஸ்தா",
 		"title": "Buona Vista MRT station",
-		"url": "/wiki/Buona_Vista_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Buona_Vista_MRT_station"
 	},
 	{
 		"codes": [
@@ -264,7 +264,7 @@
 		"name_zh_Hans": "加利谷",
 		"name_ta": "கால்டிகாட்",
 		"title": "Caldecott MRT station",
-		"url": "/wiki/Caldecott_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Caldecott_MRT_station"
 	},
 	{
 		"codes": [
@@ -274,7 +274,7 @@
 		"name_zh_Hans": "坎贝拉",
 		"name_ta": "கென்பரா",
 		"title": "Canberra MRT station",
-		"url": "/wiki/Canberra_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Canberra_MRT_station"
 	},
 	{
 		"codes": [
@@ -284,7 +284,7 @@
 		"name_zh_Hans": "广东民",
 		"name_ta": "கெண்டொன்மன்",
 		"title": "Cantonment MRT station",
-		"url": "/wiki/Cantonment_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Cantonment_MRT_station"
 	},
 	{
 		"codes": [
@@ -294,7 +294,7 @@
 		"name_zh_Hans": "凯秀",
 		"name_ta": "கேஷ்யூ",
 		"title": "Cashew MRT station",
-		"url": "/wiki/Cashew_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Cashew_MRT_station"
 	},
 	{
 		"codes": [
@@ -304,7 +304,7 @@
 		"name_zh_Hans": "樟宜机场",
 		"name_ta": "சாங்கி விமானநிலையம்",
 		"title": "Changi Airport MRT station",
-		"url": "/wiki/Changi_Airport_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Changi_Airport_MRT_station"
 	},
 	{
 		"codes": [
@@ -315,7 +315,7 @@
 		"name_zh_Hans": "牛车水",
 		"name_ta": "சைனாடவுன்",
 		"title": "Chinatown MRT station",
-		"url": "/wiki/Chinatown_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Chinatown_MRT_station"
 	},
 	{
 		"codes": [
@@ -325,7 +325,7 @@
 		"name_zh_Hans": "裕华园",
 		"name_ta": "சீனத் தோட்டம்",
 		"title": "Chinese Garden MRT station",
-		"url": "/wiki/Chinese_Garden_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Chinese_Garden_MRT_station"
 	},
 	{
 		"codes": [
@@ -336,7 +336,7 @@
 		"name_zh_Hans": "蔡厝港",
 		"name_ta": "சுவா சூ காங்",
 		"title": "Choa Chu Kang MRT/LRT station",
-		"url": "/wiki/Choa_Chu_Kang_MRT/LRT_station"
+		"url": "https://en.wikipedia.org/wiki/Choa_Chu_Kang_MRT/LRT_station"
 	},
 	{
 		"codes": [
@@ -347,7 +347,7 @@
 		"name_zh_Hans": "政府大厦",
 		"name_ta": "நகர மண்டபம்",
 		"title": "City Hall MRT station",
-		"url": "/wiki/City_Hall_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/City_Hall_MRT_station"
 	},
 	{
 		"codes": [
@@ -357,7 +357,7 @@
 		"name_zh_Hans": "克拉码头",
 		"name_ta": "கிளார்க் கீ",
 		"title": "Clarke Quay MRT station",
-		"url": "/wiki/Clarke_Quay_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Clarke_Quay_MRT_station"
 	},
 	{
 		"codes": [
@@ -367,7 +367,7 @@
 		"name_zh_Hans": "金文泰",
 		"name_ta": "கிளிமெண்டி",
 		"title": "Clementi MRT station",
-		"url": "/wiki/Clementi_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Clementi_MRT_station"
 	},
 	{
 		"codes": [
@@ -377,7 +377,7 @@
 		"name_zh_Hans": "联邦",
 		"name_ta": "காமன்வெல்த்",
 		"title": "Commonwealth MRT station",
-		"url": "/wiki/Commonwealth_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Commonwealth_MRT_station"
 	},
 	{
 		"codes": [
@@ -387,7 +387,7 @@
 		"name_zh_Hans": "达科达",
 		"name_ta": "டகோட்டா",
 		"title": "Dakota MRT station",
-		"url": "/wiki/Dakota_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Dakota_MRT_station"
 	},
 	{
 		"codes": [
@@ -399,7 +399,7 @@
 		"name_zh_Hans": "多美歌",
 		"name_ta": "தோபி காட்",
 		"title": "Dhoby Ghaut MRT station",
-		"url": "/wiki/Dhoby_Ghaut_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Dhoby_Ghaut_MRT_station"
 	},
 	{
 		"codes": [
@@ -409,7 +409,7 @@
 		"name_zh_Hans": "杜弗",
 		"name_ta": "டோவெர்",
 		"title": "Dover MRT station",
-		"url": "/wiki/Dover_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Dover_MRT_station"
 	},
 	{
 		"codes": [
@@ -419,7 +419,7 @@
 		"name_zh_Hans": "市中心",
 		"name_ta": "டௌன்டவுன்",
 		"title": "Downtown MRT station",
-		"url": "/wiki/Downtown_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Downtown_MRT_station"
 	},
 	{
 		"codes": [
@@ -429,7 +429,7 @@
 		"name_zh_Hans": "滨海中心",
 		"name_ta": "எஸ்பிளனேட்",
 		"title": "Esplanade MRT station",
-		"url": "/wiki/Esplanade_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Esplanade_MRT_station"
 	},
 	{
 		"codes": [
@@ -439,7 +439,7 @@
 		"name_zh_Hans": "友诺士",
 		"name_ta": "யூனுஸ்",
 		"title": "Eunos MRT station",
-		"url": "/wiki/Eunos_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Eunos_MRT_station"
 	},
 	{
 		"codes": [
@@ -447,10 +447,10 @@
 			"DT35"
 		],
 		"name": "Expo",
-		"name_zh_Hans": "博覽",
+		"name_zh_Hans": "博览",
 		"name_ta": "எக்ஸ்போ",
 		"title": "Expo MRT station",
-		"url": "/wiki/Expo_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Expo_MRT_station"
 	},
 	{
 		"codes": [
@@ -460,7 +460,7 @@
 		"name_zh_Hans": "花拉公园",
 		"name_ta": "ஃபேரர் பார்க்",
 		"title": "Farrer Park MRT station",
-		"url": "/wiki/Farrer_Park_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Farrer_Park_MRT_station"
 	},
 	{
 		"codes": [
@@ -470,7 +470,7 @@
 		"name_zh_Hans": "花拉路",
 		"name_ta": "ஃபேரர் சாலை",
 		"title": "Farrer Road MRT station",
-		"url": "/wiki/Farrer_Road_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Farrer_Road_MRT_station"
 	},
 	{
 		"codes": [
@@ -480,7 +480,7 @@
 		"name_zh_Hans": "福康宁",
 		"name_ta": "ஃபோர்ட் கெனிங்",
 		"title": "Fort Canning MRT station",
-		"url": "/wiki/Fort_Canning_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Fort_Canning_MRT_station"
 	},
 	{
 		"codes": [
@@ -490,7 +490,7 @@
 		"name_zh_Hans": "滨海湾花园",
 		"name_ta": "கரையோரப் பூந்தோட்டங்கள்",
 		"title": "Gardens by the Bay MRT station",
-		"url": "/wiki/Gardens_by_the_Bay_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay_MRT_station"
 	},
 	{
 		"codes": [
@@ -500,7 +500,7 @@
 		"name_zh_Hans": "芽笼峇鲁",
 		"name_ta": "கேலாங் பாரு",
 		"title": "Geylang Bahru MRT station",
-		"url": "/wiki/Geylang_Bahru_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Geylang_Bahru_MRT_station"
 	},
 	{
 		"codes": [
@@ -510,7 +510,7 @@
 		"name_zh_Hans": "大世界",
 		"name_ta": "கிரேட் வோர்ல்ட்",
 		"title": "Great World MRT station",
-		"url": "/wiki/Great_World_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Great_World_MRT_station"
 	},
 	{
 		"codes": [
@@ -520,7 +520,7 @@
 		"name_zh_Hans": "卡尔圈",
 		"name_ta": "கல் சர்க்கல்",
 		"title": "Gul Circle MRT station",
-		"url": "/wiki/Gul_Circle_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Gul_Circle_MRT_station"
 	},
 	{
 		"codes": [
@@ -531,7 +531,7 @@
 		"name_zh_Hans": "港湾",
 		"name_ta": "ஹார்பர்ஃபிரண்ட்",
 		"title": "HarbourFront MRT station",
-		"url": "/wiki/HarbourFront_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/HarbourFront_MRT_station"
 	},
 	{
 		"codes": [
@@ -541,7 +541,7 @@
 		"name_zh_Hans": "合乐",
 		"name_ta": "ஹவ்லாக்",
 		"title": "Havelock MRT station",
-		"url": "/wiki/Havelock_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Havelock_MRT_station"
 	},
 	{
 		"codes": [
@@ -551,7 +551,7 @@
 		"name_zh_Hans": "虎豹别墅",
 		"name_ta": "ஹா பர் வில்லா",
 		"title": "Haw Par Villa MRT station",
-		"url": "/wiki/Haw_Par_Villa_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Haw_Par_Villa_MRT_station"
 	},
 	{
 		"codes": [
@@ -561,7 +561,7 @@
 		"name_zh_Hans": "山景",
 		"name_ta": "ஹில்வியூ",
 		"title": "Hillview MRT station",
-		"url": "/wiki/Hillview_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Hillview_MRT_station"
 	},
 	{
 		"codes": [
@@ -571,7 +571,7 @@
 		"name_zh_Hans": "荷兰村",
 		"name_ta": "ஹாலந்து வில்லேஜ்",
 		"title": "Holland Village MRT station",
-		"url": "/wiki/Holland_Village_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Holland_Village_MRT_station"
 	},
 	{
 		"codes": [
@@ -581,7 +581,7 @@
 		"name_zh_Hans": "后港",
 		"name_ta": "ஹவ்காங்",
 		"title": "Hougang MRT station",
-		"url": "/wiki/Hougang_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Hougang_MRT_station"
 	},
 	{
 		"codes": [
@@ -591,7 +591,7 @@
 		"name_zh_Hans": "谦道",
 		"name_ta": "ஹியூம்",
 		"title": "Hume MRT station",
-		"url": "/wiki/Hume_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Hume_MRT_station"
 	},
 	{
 		"codes": [
@@ -601,7 +601,7 @@
 		"name_zh_Hans": "惹兰勿刹",
 		"name_ta": "ஜாலான் புசார்",
 		"title": "Jalan Besar MRT station",
-		"url": "/wiki/Jalan_Besar_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Jalan_Besar_MRT_station"
 	},
 	{
 		"codes": [
@@ -611,7 +611,7 @@
 		"name_zh_Hans": "裕群",
 		"name_ta": "ஜூ கூன்",
 		"title": "Joo Koon MRT station",
-		"url": "/wiki/Joo_Koon_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Joo_Koon_MRT_station"
 	},
 	{
 		"codes": [
@@ -622,7 +622,7 @@
 		"name_zh_Hans": "裕廊东",
 		"name_ta": "ஜூரோங் கிழக்கு",
 		"title": "Jurong East MRT station",
-		"url": "/wiki/Jurong_East_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Jurong_East_MRT_station"
 	},
 	{
 		"codes": [
@@ -632,7 +632,7 @@
 		"name_zh_Hans": "加基武吉",
 		"name_ta": "காக்கி புக்கிட்",
 		"title": "Kaki Bukit MRT station",
-		"url": "/wiki/Kaki_Bukit_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kaki_Bukit_MRT_station"
 	},
 	{
 		"codes": [
@@ -642,7 +642,7 @@
 		"name_zh_Hans": "加冷",
 		"name_ta": "காலாங்",
 		"title": "Kallang MRT station",
-		"url": "/wiki/Kallang_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kallang_MRT_station"
 	},
 	{
 		"codes": [
@@ -652,7 +652,7 @@
 		"name_zh_Hans": "加东公园",
 		"name_ta": "காத்தோங் பார்க்",
 		"title": "Katong Park MRT station",
-		"url": "/wiki/Katong_Park_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Katong_Park_MRT_station"
 	},
 	{
 		"codes": [
@@ -662,7 +662,7 @@
 		"name_zh_Hans": "景万岸",
 		"name_ta": "கெம்பாங்கான்",
 		"title": "Kembangan MRT station",
-		"url": "/wiki/Kembangan_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kembangan_MRT_station"
 	},
 	{
 		"codes": [
@@ -672,7 +672,7 @@
 		"name_zh_Hans": "肯特岗",
 		"name_ta": "கெண்ட் ரிஜ்",
 		"title": "Kent Ridge MRT station",
-		"url": "/wiki/Kent_Ridge_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kent_Ridge_MRT_station"
 	},
 	{
 		"codes": [
@@ -682,7 +682,7 @@
 		"name_zh_Hans": "吉宝",
 		"name_ta": "கெப்பல்",
 		"title": "Keppel MRT station",
-		"url": "/wiki/Keppel_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Keppel_MRT_station"
 	},
 	{
 		"codes": [
@@ -692,7 +692,7 @@
 		"name_zh_Hans": "卡迪",
 		"name_ta": "காதிப்",
 		"title": "Khatib MRT station",
-		"url": "/wiki/Khatib_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Khatib_MRT_station"
 	},
 	{
 		"codes": [
@@ -702,7 +702,7 @@
 		"name_zh_Hans": "阿尔柏王园",
 		"name_ta": "கிங் ஆல்பர்ட் பார்க்",
 		"title": "King Albert Park MRT station",
-		"url": "/wiki/King_Albert_Park_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/King_Albert_Park_MRT_station"
 	},
 	{
 		"codes": [
@@ -712,7 +712,7 @@
 		"name_zh_Hans": "高文",
 		"name_ta": "கோவன்",
 		"title": "Kovan MRT station",
-		"url": "/wiki/Kovan_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kovan_MRT_station"
 	},
 	{
 		"codes": [
@@ -722,7 +722,7 @@
 		"name_zh_Hans": "克兰芝",
 		"name_ta": "கிராஞ்சி",
 		"title": "Kranji MRT station",
-		"url": "/wiki/Kranji_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Kranji_MRT_station"
 	},
 	{
 		"codes": [
@@ -732,7 +732,7 @@
 		"name_zh_Hans": "拉柏多公园",
 		"name_ta": "லாப்ரடார் பூங்கா",
 		"title": "Labrador Park MRT station",
-		"url": "/wiki/Labrador_Park_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Labrador_Park_MRT_station"
 	},
 	{
 		"codes": [
@@ -742,7 +742,7 @@
 		"name_zh_Hans": "湖畔",
 		"name_ta": "ஏரிக்கரை",
 		"title": "Lakeside MRT station",
-		"url": "/wiki/Lakeside_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Lakeside_MRT_station"
 	},
 	{
 		"codes": [
@@ -752,7 +752,7 @@
 		"name_zh_Hans": "劳明达",
 		"name_ta": "லவண்டர்",
 		"title": "Lavender MRT station",
-		"url": "/wiki/Lavender_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Lavender_MRT_station"
 	},
 	{
 		"codes": [
@@ -762,7 +762,7 @@
 		"name_zh_Hans": "伦多",
 		"name_ta": "லென்ட்டோர்",
 		"title": "Lentor MRT station",
-		"url": "/wiki/Lentor_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Lentor_MRT_station"
 	},
 	{
 		"codes": [
@@ -773,7 +773,7 @@
 		"name_zh_Hans": "小印度",
 		"name_ta": "லிட்டில் இந்தியா",
 		"title": "Little India MRT station",
-		"url": "/wiki/Little_India_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Little_India_MRT_station"
 	},
 	{
 		"codes": [
@@ -783,7 +783,7 @@
 		"name_zh_Hans": "罗弄泉",
 		"name_ta": "லோரோங் சுவான்",
 		"title": "Lorong Chuan MRT station",
-		"url": "/wiki/Lorong_Chuan_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Lorong_Chuan_MRT_station"
 	},
 	{
 		"codes": [
@@ -794,7 +794,7 @@
 		"name_zh_Hans": "麦波申",
 		"name_ta": "மெக்பர்சன்",
 		"title": "MacPherson MRT station",
-		"url": "/wiki/MacPherson_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/MacPherson_MRT_station"
 	},
 	{
 		"codes": [
@@ -806,7 +806,7 @@
 		"name_zh_Hans": "滨海湾",
 		"name_ta": "மரீனா பே",
 		"title": "Marina Bay MRT station",
-		"url": "/wiki/Marina_Bay_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marina_Bay_MRT_station"
 	},
 	{
 		"codes": [
@@ -816,7 +816,7 @@
 		"name_zh_Hans": "滨海南码头",
 		"name_ta": "மரினா சவுத் பியர்",
 		"title": "Marina South Pier MRT station",
-		"url": "/wiki/Marina_South_Pier_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marina_South_Pier_MRT_station"
 	},
 	{
 		"codes": [
@@ -826,7 +826,7 @@
 		"name_zh_Hans": "马林百列",
 		"name_ta": "மரீன் பரேட்",
 		"title": "Marine Parade MRT station",
-		"url": "/wiki/Marine_Parade_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marine_Parade_MRT_station"
 	},
 	{
 		"codes": [
@@ -836,7 +836,7 @@
 		"name_zh_Hans": "马林台",
 		"name_ta": "மரீன் டெரஸ்",
 		"title": "Marine Terrace MRT station",
-		"url": "/wiki/Marine_Terrace_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marine_Terrace_MRT_station"
 	},
 	{
 		"codes": [
@@ -846,7 +846,7 @@
 		"name_zh_Hans": "马西岭",
 		"name_ta": "மார்சிலிங்",
 		"title": "Marsiling MRT station",
-		"url": "/wiki/Marsiling_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marsiling_MRT_station"
 	},
 	{
 		"codes": [
@@ -856,7 +856,7 @@
 		"name_zh_Hans": "玛丽蒙",
 		"name_ta": "மேரிமவுண்ட்",
 		"title": "Marymount MRT station",
-		"url": "/wiki/Marymount_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Marymount_MRT_station"
 	},
 	{
 		"codes": [
@@ -866,7 +866,7 @@
 		"name_zh_Hans": "玛达",
 		"name_ta": "மாத்தார்",
 		"title": "Mattar MRT station",
-		"url": "/wiki/Mattar_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Mattar_MRT_station"
 	},
 	{
 		"codes": [
@@ -876,7 +876,7 @@
 		"name_zh_Hans": "麦士威",
 		"name_ta": "மெச்ஸ்வெல்",
 		"title": "Maxwell MRT station",
-		"url": "/wiki/Maxwell_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Maxwell_MRT_station"
 	},
 	{
 		"codes": [
@@ -886,7 +886,7 @@
 		"name_zh_Hans": "美华",
 		"name_ta": "மேஃபிளவர்",
 		"title": "Mayflower MRT station",
-		"url": "/wiki/Mayflower_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Mayflower_MRT_station"
 	},
 	{
 		"codes": [
@@ -896,7 +896,7 @@
 		"name_zh_Hans": "蒙巴登",
 		"name_ta": "மவுண்ட்பேட்டன்",
 		"title": "Mountbatten MRT station",
-		"url": "/wiki/Mountbatten_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Mountbatten_MRT_station"
 	},
 	{
 		"codes": [
@@ -906,7 +906,7 @@
 		"name_zh_Hans": "纳比雅",
 		"name_ta": "நேப்பியர்",
 		"title": "Napier MRT station",
-		"url": "/wiki/Napier_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Napier_MRT_station"
 	},
 	{
 		"codes": [
@@ -917,7 +917,7 @@
 		"name_zh_Hans": "纽顿",
 		"name_ta": "நியூட்டன்",
 		"title": "Newton MRT station",
-		"url": "/wiki/Newton_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Newton_MRT_station"
 	},
 	{
 		"codes": [
@@ -927,7 +927,7 @@
 		"name_zh_Hans": "尼诰大道",
 		"name_ta": "நிக்கல் நெடுஞ்சாலை",
 		"title": "Nicoll Highway MRT station",
-		"url": "/wiki/Nicoll_Highway_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Nicoll_Highway_MRT_station"
 	},
 	{
 		"codes": [
@@ -937,7 +937,7 @@
 		"name_zh_Hans": "诺维娜",
 		"name_ta": "நொவீனா",
 		"title": "Novena MRT station",
-		"url": "/wiki/Novena_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Novena_MRT_station"
 	},
 	{
 		"codes": [
@@ -947,7 +947,7 @@
 		"name_zh_Hans": "纬壹",
 		"name_ta": "ஒன்-நார்த்",
 		"title": "One-north MRT station",
-		"url": "/wiki/One-north_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/One-north_MRT_station"
 	},
 	{
 		"codes": [
@@ -958,7 +958,7 @@
 		"name_zh_Hans": "乌节",
 		"name_ta": "ஆர்ச்சர்ட்",
 		"title": "Orchard MRT station",
-		"url": "/wiki/Orchard_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Orchard_MRT_station"
 	},
 	{
 		"codes": [
@@ -968,7 +968,7 @@
 		"name_zh_Hans": "乌节大道",
 		"name_ta": "ஆர்ச்சர்ட் பொலிவார்ட்",
 		"title": "Orchard Boulevard MRT station",
-		"url": "/wiki/Orchard_Boulevard_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Orchard_Boulevard_MRT_station"
 	},
 	{
 		"codes": [
@@ -980,7 +980,7 @@
 		"name_zh_Hans": "欧南园",
 		"name_ta": "ஊட்ரம் பார்க்",
 		"title": "Outram Park MRT station",
-		"url": "/wiki/Outram_Park_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Outram_Park_MRT_station"
 	},
 	{
 		"codes": [
@@ -990,7 +990,7 @@
 		"name_zh_Hans": "巴西班让",
 		"name_ta": "பாசிர் பாஞ்சாங்",
 		"title": "Pasir Panjang MRT station",
-		"url": "/wiki/Pasir_Panjang_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Pasir_Panjang_MRT_station"
 	},
 	{
 		"codes": [
@@ -1000,7 +1000,7 @@
 		"name_zh_Hans": "巴西立",
 		"name_ta": "பாசிர் ரிஸ்",
 		"title": "Pasir Ris MRT station",
-		"url": "/wiki/Pasir_Ris_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Pasir_Ris_MRT_station"
 	},
 	{
 		"codes": [
@@ -1011,7 +1011,7 @@
 		"name_zh_Hans": "巴耶利峇",
 		"name_ta": "பாய லேபார்",
 		"title": "Paya Lebar MRT station",
-		"url": "/wiki/Paya_Lebar_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Paya_Lebar_MRT_station"
 	},
 	{
 		"codes": [
@@ -1021,7 +1021,7 @@
 		"name_zh_Hans": "先驱",
 		"name_ta": "பயனியர்",
 		"title": "Pioneer MRT station",
-		"url": "/wiki/Pioneer_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Pioneer_MRT_station"
 	},
 	{
 		"codes": [
@@ -1031,7 +1031,7 @@
 		"name_zh_Hans": "波东巴西",
 		"name_ta": "போத்தோங் பாசிர்",
 		"title": "Potong Pasir MRT station",
-		"url": "/wiki/Potong_Pasir_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Potong_Pasir_MRT_station"
 	},
 	{
 		"codes": [
@@ -1041,7 +1041,7 @@
 		"name_zh_Hans": "爱德华太子路",
 		"name_ta": "பிரின்ஸ் எட்வர்ட் ரோடு",
 		"title": "Prince Edward Road MRT station",
-		"url": "/wiki/Prince_Edward_Road_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Prince_Edward_Road_MRT_station"
 	},
 	{
 		"codes": [
@@ -1052,7 +1052,7 @@
 		"name_zh_Hans": "宝门廊",
 		"name_ta": "புரொமனாட்",
 		"title": "Promenade MRT station",
-		"url": "/wiki/Promenade_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Promenade_MRT_station"
 	},
 	{
 		"codes": [
@@ -1063,7 +1063,7 @@
 		"name_zh_Hans": "榜鹅",
 		"name_ta": "பொங்கோல்",
 		"title": "Punggol MRT/LRT station",
-		"url": "/wiki/Punggol_MRT/LRT_station"
+		"url": "https://en.wikipedia.org/wiki/Punggol_MRT/LRT_station"
 	},
 	{
 		"codes": [
@@ -1073,7 +1073,7 @@
 		"name_zh_Hans": "榜鹅海岸",
 		"name_ta": "பொங்கோல் கோஸ்ட்",
 		"title": "Punggol Coast MRT station",
-		"url": "/wiki/Punggol_Coast_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Punggol_Coast_MRT_station"
 	},
 	{
 		"codes": [
@@ -1083,7 +1083,7 @@
 		"name_zh_Hans": "女皇镇",
 		"name_ta": "குவீன்ஸ்டவுன்",
 		"title": "Queenstown MRT station",
-		"url": "/wiki/Queenstown_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Queenstown_MRT_station"
 	},
 	{
 		"codes": [
@@ -1094,7 +1094,7 @@
 		"name_zh_Hans": "莱佛士坊",
 		"name_ta": "ராஃபிள்ஸ் பிளேஸ்",
 		"title": "Raffles Place MRT station",
-		"url": "/wiki/Raffles_Place_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Raffles_Place_MRT_station"
 	},
 	{
 		"codes": [
@@ -1104,7 +1104,7 @@
 		"name_zh_Hans": "红山",
 		"name_ta": "ரெட்ஹில்",
 		"title": "Redhill MRT station",
-		"url": "/wiki/Redhill_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Redhill_MRT_station"
 	},
 	{
 		"codes": [
@@ -1114,7 +1114,7 @@
 		"name_zh_Hans": "梧槽",
 		"name_ta": "ரோச்சோர்",
 		"title": "Rochor MRT station",
-		"url": "/wiki/Rochor_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Rochor_MRT_station"
 	},
 	{
 		"codes": [
@@ -1124,7 +1124,7 @@
 		"name_zh_Hans": "三巴旺",
 		"name_ta": "செம்பாவாங்",
 		"title": "Sembawang MRT station",
-		"url": "/wiki/Sembawang_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Sembawang_MRT_station"
 	},
 	{
 		"codes": [
@@ -1135,7 +1135,7 @@
 		"name_zh_Hans": "盛港",
 		"name_ta": "செங்காங்",
 		"title": "Sengkang MRT/LRT station",
-		"url": "/wiki/Sengkang_MRT/LRT_station"
+		"url": "https://en.wikipedia.org/wiki/Sengkang_MRT/LRT_station"
 	},
 	{
 		"codes": [
@@ -1146,7 +1146,7 @@
 		"name_zh_Hans": "实龙岗",
 		"name_ta": "சிராங்கூன்",
 		"title": "Serangoon MRT station",
-		"url": "/wiki/Serangoon_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Serangoon_MRT_station"
 	},
 	{
 		"codes": [
@@ -1156,7 +1156,7 @@
 		"name_zh_Hans": "珊顿道",
 		"name_ta": "ஷென்ட்டன் வே",
 		"title": "Shenton Way MRT station",
-		"url": "/wiki/Shenton_Way_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Shenton_Way_MRT_station"
 	},
 	{
 		"codes": [
@@ -1166,7 +1166,7 @@
 		"name_zh_Hans": "实乞纳",
 		"name_ta": "சிக்லாப்",
 		"title": "Siglap MRT station",
-		"url": "/wiki/Siglap_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Siglap_MRT_station"
 	},
 	{
 		"codes": [
@@ -1176,7 +1176,7 @@
 		"name_zh_Hans": "四美",
 		"name_ta": "ஸீமெய்",
 		"title": "Simei MRT station",
-		"url": "/wiki/Simei_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Simei_MRT_station"
 	},
 	{
 		"codes": [
@@ -1186,7 +1186,7 @@
 		"name_zh_Hans": "第六道",
 		"name_ta": "சிக்ஸ்த் அவென்யூ",
 		"title": "Sixth Avenue MRT station",
-		"url": "/wiki/Sixth_Avenue_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Sixth_Avenue_MRT_station"
 	},
 	{
 		"codes": [
@@ -1196,7 +1196,7 @@
 		"name_zh_Hans": "索美塞",
 		"name_ta": "சாமர்செட்",
 		"title": "Somerset MRT station",
-		"url": "/wiki/Somerset_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Somerset_MRT_station"
 	},
 	{
 		"codes": [
@@ -1206,7 +1206,7 @@
 		"name_zh_Hans": "春叶",
 		"name_ta": "ஸ்பிரிங்லீஃவ்",
 		"title": "Springleaf MRT station",
-		"url": "/wiki/Springleaf_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Springleaf_MRT_station"
 	},
 	{
 		"codes": [
@@ -1216,7 +1216,7 @@
 		"name_zh_Hans": "体育场",
 		"name_ta": "ஸ்டேடியம்",
 		"title": "Stadium MRT station",
-		"url": "/wiki/Stadium_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Stadium_MRT_station"
 	},
 	{
 		"codes": [
@@ -1227,7 +1227,7 @@
 		"name_zh_Hans": "史蒂芬",
 		"name_ta": "ஸ்டீவன்ஸ்",
 		"title": "Stevens MRT station",
-		"url": "/wiki/Stevens_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Stevens_MRT_station"
 	},
 	{
 		"codes": [
@@ -1237,7 +1237,7 @@
 		"name_zh_Hans": "大成",
 		"name_ta": "தை செங்",
 		"title": "Tai Seng MRT station",
-		"url": "/wiki/Tai_Seng_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tai_Seng_MRT_station"
 	},
 	{
 		"codes": [
@@ -1248,7 +1248,7 @@
 		"name_zh_Hans": "淡滨尼",
 		"name_ta": "தெம்பனிஸ்",
 		"title": "Tampines MRT station",
-		"url": "/wiki/Tampines_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tampines_MRT_station"
 	},
 	{
 		"codes": [
@@ -1258,7 +1258,7 @@
 		"name_zh_Hans": "淡滨尼东",
 		"name_ta": "தெம்பினிஸ் ஈஸ்ட்",
 		"title": "Tampines East MRT station",
-		"url": "/wiki/Tampines_East_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tampines_East_MRT_station"
 	},
 	{
 		"codes": [
@@ -1268,7 +1268,7 @@
 		"name_zh_Hans": "淡滨尼西",
 		"name_ta": "தெம்பினிஸ் வெஸ்ட்",
 		"title": "Tampines West MRT station",
-		"url": "/wiki/Tampines_West_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tampines_West_MRT_station"
 	},
 	{
 		"codes": [
@@ -1278,7 +1278,7 @@
 		"name_zh_Hans": "陈嘉庚",
 		"name_ta": "டான் கா கீ",
 		"title": "Tan Kah Kee MRT station",
-		"url": "/wiki/Tan_Kah_Kee_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tan_Kah_Kee_MRT_station"
 	},
 	{
 		"codes": [
@@ -1289,7 +1289,7 @@
 		"name_zh_Hans": "丹那美拉",
 		"name_ta": "தானா மேரா",
 		"title": "Tanah Merah MRT station",
-		"url": "/wiki/Tanah_Merah_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tanah_Merah_MRT_station"
 	},
 	{
 		"codes": [
@@ -1299,7 +1299,7 @@
 		"name_zh_Hans": "丹戎加东",
 		"name_ta": "தஞ்சோங் காத்தோங்",
 		"title": "Tanjong Katong MRT station",
-		"url": "/wiki/Tanjong_Katong_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tanjong_Katong_MRT_station"
 	},
 	{
 		"codes": [
@@ -1309,7 +1309,7 @@
 		"name_zh_Hans": "丹戎巴葛",
 		"name_ta": "தஞ்சோங் பகார்",
 		"title": "Tanjong Pagar MRT station",
-		"url": "/wiki/Tanjong_Pagar_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tanjong_Pagar_MRT_station"
 	},
 	{
 		"codes": [
@@ -1319,7 +1319,7 @@
 		"name_zh_Hans": "丹戎禺",
 		"name_ta": "தஞ்சோங் ரூ",
 		"title": "Tanjong Rhu MRT station",
-		"url": "/wiki/Tanjong_Rhu_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tanjong_Rhu_MRT_station"
 	},
 	{
 		"codes": [
@@ -1329,7 +1329,7 @@
 		"name_zh_Hans": "直落亚逸",
 		"name_ta": "தெலுக் ஆயர்",
 		"title": "Telok Ayer MRT station",
-		"url": "/wiki/Telok_Ayer_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Telok_Ayer_MRT_station"
 	},
 	{
 		"codes": [
@@ -1339,7 +1339,7 @@
 		"name_zh_Hans": "直落布兰雅",
 		"name_ta": "தெலுக் பிளாங்கா",
 		"title": "Telok Blangah MRT station",
-		"url": "/wiki/Telok_Blangah_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Telok_Blangah_MRT_station"
 	},
 	{
 		"codes": [
@@ -1349,7 +1349,7 @@
 		"name_zh_Hans": "中峇鲁",
 		"name_ta": "தியோங் பாரு",
 		"title": "Tiong Bahru MRT station",
-		"url": "/wiki/Tiong_Bahru_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tiong_Bahru_MRT_station"
 	},
 	{
 		"codes": [
@@ -1359,7 +1359,7 @@
 		"name_zh_Hans": "大巴窑",
 		"name_ta": "தோ பாயோ",
 		"title": "Toa Payoh MRT station",
-		"url": "/wiki/Toa_Payoh_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Toa_Payoh_MRT_station"
 	},
 	{
 		"codes": [
@@ -1369,7 +1369,7 @@
 		"name_zh_Hans": "大士弯",
 		"name_ta": "துவாஸ் கிரசண்ட்",
 		"title": "Tuas Crescent MRT station",
-		"url": "/wiki/Tuas_Crescent_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tuas_Crescent_MRT_station"
 	},
 	{
 		"codes": [
@@ -1379,7 +1379,7 @@
 		"name_zh_Hans": "大士连路",
 		"name_ta": "துவாஸ் லிங்க்",
 		"title": "Tuas Link MRT station",
-		"url": "/wiki/Tuas_Link_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tuas_Link_MRT_station"
 	},
 	{
 		"codes": [
@@ -1389,7 +1389,7 @@
 		"name_zh_Hans": "大士西路",
 		"name_ta": "துவாஸ் வெஸ்ட் ரோடு",
 		"title": "Tuas West Road MRT station",
-		"url": "/wiki/Tuas_West_Road_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Tuas_West_Road_MRT_station"
 	},
 	{
 		"codes": [
@@ -1399,7 +1399,7 @@
 		"name_zh_Hans": "乌美",
 		"name_ta": "உபி",
 		"title": "Ubi MRT station",
-		"url": "/wiki/Ubi_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Ubi_MRT_station"
 	},
 	{
 		"codes": [
@@ -1409,7 +1409,7 @@
 		"name_zh_Hans": "樟宜上段",
 		"name_ta": "அப்பர் சாங்கி",
 		"title": "Upper Changi MRT station",
-		"url": "/wiki/Upper_Changi_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Upper_Changi_MRT_station"
 	},
 	{
 		"codes": [
@@ -1419,7 +1419,7 @@
 		"name_zh_Hans": "汤申路上段",
 		"name_ta": "அப்பர் தாம்சன்",
 		"title": "Upper Thomson MRT station",
-		"url": "/wiki/Upper_Thomson_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Upper_Thomson_MRT_station"
 	},
 	{
 		"codes": [
@@ -1430,7 +1430,7 @@
 		"name_zh_Hans": "兀兰",
 		"name_ta": "ஊட்லண்ட்ஸ்",
 		"title": "Woodlands MRT station",
-		"url": "/wiki/Woodlands_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Woodlands_MRT_station"
 	},
 	{
 		"codes": [
@@ -1440,7 +1440,7 @@
 		"name_zh_Hans": "兀兰北",
 		"name_ta": "ஊட்லண்ட்ஸ் நார்த்",
 		"title": "Woodlands North MRT station",
-		"url": "/wiki/Woodlands_North_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Woodlands_North_MRT_station"
 	},
 	{
 		"codes": [
@@ -1450,7 +1450,7 @@
 		"name_zh_Hans": "兀兰南",
 		"name_ta": "ஊட்லண்ட்ஸ் சவுத்",
 		"title": "Woodlands South MRT station",
-		"url": "/wiki/Woodlands_South_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Woodlands_South_MRT_station"
 	},
 	{
 		"codes": [
@@ -1460,7 +1460,7 @@
 		"name_zh_Hans": "兀里",
 		"name_ta": "உட் லீ",
 		"title": "Woodleigh MRT station",
-		"url": "/wiki/Woodleigh_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Woodleigh_MRT_station"
 	},
 	{
 		"codes": [
@@ -1470,7 +1470,7 @@
 		"name_zh_Hans": "油池",
 		"name_ta": "இயூ டீ",
 		"title": "Yew Tee MRT station",
-		"url": "/wiki/Yew_Tee_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Yew_Tee_MRT_station"
 	},
 	{
 		"codes": [
@@ -1480,7 +1480,7 @@
 		"name_zh_Hans": "杨厝港",
 		"name_ta": "இயோ சூ காங்",
 		"title": "Yio Chu Kang MRT station",
-		"url": "/wiki/Yio_Chu_Kang_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Yio_Chu_Kang_MRT_station"
 	},
 	{
 		"codes": [
@@ -1490,6 +1490,6 @@
 		"name_zh_Hans": "义顺",
 		"name_ta": "யீஷூன்",
 		"title": "Yishun MRT station",
-		"url": "/wiki/Yishun_MRT_station"
+		"url": "https://en.wikipedia.org/wiki/Yishun_MRT_station"
 	}
 ]
