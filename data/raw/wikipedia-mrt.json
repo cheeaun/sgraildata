@@ -1491,5 +1491,36 @@
 		"name_ta": "யீஷூன்",
 		"title": "Yishun MRT station",
 		"url": "https://en.wikipedia.org/wiki/Yishun_MRT_station"
+	},
+	{
+		"codes": [
+			"TE30"
+		],
+		"name": "Bedok South",
+		"name_zh_Hans": "勿洛南",
+		"name_ta": "பிடோக் சவுத்",
+		"title": "Bedok South MRT station",
+		"url": "https://en.wikipedia.org/wiki/Bedok_South_MRT_station"
+	},
+	{
+		"codes": [
+			"DT37",
+			"TE31"
+		],
+		"name": "Sungei Bedok",
+		"name_zh_Hans": "双溪勿洛",
+		"name_ta": "சுங்கை பிடோக்",
+		"title": "Sungei Bedok MRT station",
+		"url": "https://en.wikipedia.org/wiki/Sungei_Bedok_MRT_station"
+	},
+	{
+		"codes": [
+			"DT36"
+		],
+		"name": "Xilin",
+		"name_zh_Hans": "锡林",
+		"name_ta": "ஸீலின்",
+		"title": "Xilin MRT station",
+		"url": "https://en.wikipedia.org/wiki/Xilin_MRT_station"
 	}
 ]

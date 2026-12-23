@@ -66,7 +66,7 @@ data.gov.sg dataset ID), station-code ordering, and the code-prefix color map.
 Main raw inputs for `sg-rail.geojson`:
 - Citymapper routes/stopping patterns
 - Wikipedia MRT/LRT tables for names and codes
-- DataMall `TrainStationExit.zip` for exits
+- LTA MRT Station Exit GeoJSON from data.gov.sg for exits
 - URA Master Plan 2025 rail-station GeoJSON for buildings
 
 ## Geometry handling

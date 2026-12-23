@@ -11,6 +11,7 @@ const centerOfMass = require('@turf/center-of-mass').default;
 const nearestPoint = require('@turf/nearest-point').default;
 const { rewind, simplify } = require('@turf/turf');
 const namer = require('color-namer');
+const { resolveExitStation } = require('./lib/exit-station');
 const { chaikin } = require('chaikin');
 const {
   collapseRepeatedLoops,
@@ -61,22 +62,6 @@ function sortStationCodes(a, b) {
   if (bIndex === -1) bIndex = 99;
   return aIndex - bIndex;
 }
-function stationName2Codes(name) {
-  const cleanName = name
-    .replace(/(l|m)rt/i, '')
-    .replace(/stat?ion/i, '')
-    .trim();
-
-  const wikipedia = stationName2Wikipedia(cleanName);
-  const codes = wikipedia ? filterInvalidCodes(wikipedia.codes) : [];
-
-  codes.sort(sortStationCodes);
-  if (!codes.length) {
-    console.warn('NO CODES', name);
-  }
-  return codes;
-}
-
 const wikipediaData = [...wikipediaMRTData, ...wikipediaLRTData];
 function stationName2Wikipedia(name) {
   return wikipediaData.find((d) => {
@@ -413,20 +398,15 @@ const lines = routes
 console.log('Generate Exits...');
 const exitsList = exitsData.features
   .map((f) => {
-    const {
-      properties: { stn_name, exit_code: _exit_code },
-      geometry,
-    } = f;
-    const exit_code = _exit_code.replace(/exit\s+?/i, '').toUpperCase();
-    if (/^null/i.test(exit_code)) return;
-
-    let codes = stationName2Codes(stn_name);
-    if (!codes?.length) return;
-
-    // if (codes.includes('NS9') && /[a-z]/i.test(exit_code)) {
-    //   // Deprecated in favor of 123s https://landtransportguru.net/woodlands-station/
-    //   return;
-    // }
+    const { geometry, properties } = f;
+    const resolved = resolveExitStation(properties, wikipediaData);
+    if (!resolved) {
+      console.warn('NO CODES', properties.STATION_NA ?? properties.stn_name);
+      return;
+    }
+    const { stationName: stn_name, exit: exit_code } = resolved;
+    const codes = filterInvalidCodes(resolved.codes).sort(sortStationCodes);
+    if (!codes.length) return;
 
     const joinedCodes = codes.join('-');
 

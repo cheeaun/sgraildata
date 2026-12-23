@@ -44,8 +44,6 @@
     "@turf/turf": "^7.4.0",
     "chaikin": "^1.0.0",
     "cheerio": "^1.2.0",
-    "color-namer": "^1.4.0",
-    "proj4": "^2.23.0",
-    "shapefile": "^0.6.6"
+    "color-namer": "^1.4.0"
   }
 }
