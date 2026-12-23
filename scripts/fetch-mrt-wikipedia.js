@@ -1,10 +1,10 @@
-const { fetch, writeFile } = require('../utils');
+const { fetch, readFile, writeFile } = require('../utils');
 const cheerio = require('cheerio');
 
 const data = [];
 const names = [];
 
-function scrapeTable($, $table) {
+function scrapeTable($, $table, include = () => true) {
   $table.find('tr').each((i, row) => {
     const $th = $(row).find('th').first();
     if (!$th.length) return;
@@ -17,7 +17,7 @@ function scrapeTable($, $table) {
       $a.length && $a.attr('title') ? $a.attr('title').trim() : null;
     const name = $a.length ? $a.text().trim() : $th.text().trim();
 
-    if (!name || names.includes(name)) return;
+    if (!name || names.includes(name) || !include(name)) return;
 
     const $tds = $(row).find('td');
     if ($tds.length < 3) return;
@@ -49,6 +49,19 @@ fetch('https://en.wikipedia.org/wiki/List_of_Singapore_MRT_stations', {
   const $ = cheerio.load(res.body);
   const $inOperation = $('[data-mw-section-id="3"]');
   scrapeTable($, $inOperation.find('table.wikitable').first());
+
+  // Citymapper can publish the tracks/stops just before an opening. Include
+  // those stations from Wikipedia's future table, but not unrelated projects.
+  const { stops } = readFile('data/raw/routes.citymapper.json');
+  const mappedMrtNames = new Set(
+    Object.values(stops)
+      .filter((stop) => stop.brands.includes('SingaporeMRT'))
+      .map((stop) => stop.name.trim().toLowerCase()),
+  );
+  const $future = $('[data-mw-section-id="5"]');
+  scrapeTable($, $future.find('table.wikitable').first(), (name) =>
+    mappedMrtNames.has(name.toLowerCase()),
+  );
 
   writeFile('./data/raw/wikipedia-mrt.json', data);
   console.log(`Fetched ${data.length} MRT stations from Wikipedia`);
