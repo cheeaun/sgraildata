@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Extend the Downtown and Thomson-East Coast lines with Xilin, Sungei Bedok and Bedok South, including 11 exits and three station buildings
+- Switch to LTA MRT Station Exit GeoJSON on data.gov.sg and resolve station names and codes to full interchange references
+- Add regression tests for Citymapper stop coverage, exit matching, station buildings and alignment with each extension line
+
 ## 6.0.0 (27 November 2026)
 
 - Update station buildings from URA Master Plan 2025
