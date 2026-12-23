@@ -2,9 +2,9 @@
 
 ## Unreleased
 
-- Extend the Downtown and Thomson-East Coast lines with Xilin, Sungei Bedok and Bedok South, including 11 exits and three station buildings
-- Switch to LTA MRT Station Exit GeoJSON on data.gov.sg and resolve station names and codes to full interchange references
-- Add regression tests for Citymapper stop coverage, exit matching, station buildings and alignment with each extension line
+- Add Downtown Line Stage 3 Extension and Thomson-East Coast Line Stage 5 stations (Xilin DT36, Sungei Bedok DT37/TE31, Bedok South TE30)
+- Update station exits from LTA MRT Station Exit GeoJSON
+- Update Punggol LRT East Loop alignment
 
 ## 6.0.0 (27 November 2026)
 
