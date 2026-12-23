@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 7.0.0 (23 December 2026)
 
 - Add Downtown Line Stage 3 Extension and Thomson-East Coast Line Stage 5 stations (Xilin DT36, Sungei Bedok DT37/TE31, Bedok South TE30)
 - Update station exits from LTA MRT Station Exit GeoJSON
